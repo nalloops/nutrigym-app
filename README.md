@@ -37,9 +37,9 @@ riwayat perawatannya.
 ### b. Halaman Jadwal Piket : `jadwal.php`
 | Operasi | Keterangan |
 |---|---|
-| **Create** | Tambah jadwal staf (hari + shift), termasuk staf pengganti |
+| **Create** | Tambah jadwal staf (hari + sesi) |
 | **Read** | Jadwal dikelompokkan per hari dan sesi |
-| **Update** | Ubah jadwal atau ubah status kehadiran cepat |
+| **Update** | Ubah jadwal atau ubah status kehadiran cepat, serta staff pengganti |
 | **Delete** | Hapus jadwal |
 
 ### c. Halaman Peralatan : `peralatan.php`
