@@ -1,11 +1,11 @@
-# NutriGym — Aplikasi Manajemen Gym Kampus
+# NutriGym App — Aplikasi Manajemen NutriGym
 
-Aplikasi web sederhana untuk mengelola operasional gym kampus: pencatatan kunjungan
+Aplikasi web sederhana untuk mengelola operasional NutriGym: pencatatan kunjungan
 dan pembayaran, penjadwalan piket pengurus, serta pengelolaan peralatan beserta
 riwayat perawatannya.
 
 - **Teknologi:** PHP (prosedural) + PostgreSQL + Apache
-- **Database:** schema `nutrigym` — 9 tabel, 5 view
+- **Database:** schema `nutrigym` : 9 tabel, 5 view
 - **Tarif kunjungan:** Rp2.000
 
 ---
