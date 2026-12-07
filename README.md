@@ -14,12 +14,12 @@ riwayat perawatannya.
 
 **Pengelolaan operasional gym kampus**, mencakup tiga alur:
 
-1. **Kunjungan & pembayaran** — civitas (mahasiswa/tendik) datang, dicatat sesi
+1. **Kunjungan & pembayaran** : civitas (mahasiswa/tendik) datang, dicatat sesi
    kunjungannya, lalu membayar tarif tetap **Rp2.000** (Tunai/QRIS). Satu orang
    maksimal satu sesi per hari.
-2. **Jadwal piket** — pengurus (staf) dijadwalkan bertugas per hari (Senin–Jumat)
+2. **Jadwal piket** : pengurus (staf) dijadwalkan bertugas per hari (Senin–Jumat)
    dan per sesi, termasuk pengaturan staf pengganti serta status kehadiran.
-3. **Peralatan & perawatan** — pengelolaan stok alat gym (jumlah, rusak, perlu
+3. **Peralatan & perawatan** : pengelolaan stok alat gym (jumlah, rusak, perlu
    perawatan) dan pencatatan riwayat perawatan oleh staf.
 
 ---
